@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" alt="familiard logo" width="120" height="120"></p>
+
 # familiard
 
 A very light desktop pet that lives on your screen. It can be dragged between monitors,
